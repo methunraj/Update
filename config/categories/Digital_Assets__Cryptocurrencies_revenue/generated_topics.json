@@ -1,0 +1,46 @@
+[
+  {
+    "topic": "Bitcoin",
+    "active": true
+  },
+  {
+    "topic": "Ethereum",
+    "active": false
+  },
+  {
+    "topic": "Cryptocurrency",
+    "active": true
+  },
+  {
+    "topic": "Blockchain",
+    "active": false
+  },
+  {
+    "topic": "Regulation",
+    "active": false
+  },
+  {
+    "topic": "DeFi",
+    "active": false
+  },
+  {
+    "topic": "NFTs",
+    "active": false
+  },
+  {
+    "topic": "Mining",
+    "active": false
+  },
+  {
+    "topic": "Exchanges",
+    "active": false
+  },
+  {
+    "topic": "Inflation",
+    "active": false
+  },
+  {
+    "topic": "Crypto",
+    "active": true
+  }
+]

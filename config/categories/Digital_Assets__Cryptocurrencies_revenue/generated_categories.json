@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Geopolitical Events",
+    "description": "Events or situations arising from interactions between countries that may affect the cryptocurrency market, such as wars, trade disputes, or diplomatic relations.",
+    "growth_constraint_min": -10.0,
+    "growth_constraint_max": 10.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Regulatory Changes",
+    "description": "Changes in laws and regulations governing cryptocurrencies, including government actions, legal rulings, and new compliance requirements that can influence market behavior.",
+    "growth_constraint_min": -10.0,
+    "growth_constraint_max": 10.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Strategic Investments",
+    "description": "Investments made by major corporations, financial institutions, or venture capitalists into cryptocurrency projects or companies, impacting market sentiment and growth prospects.",
+    "growth_constraint_min": -10.0,
+    "growth_constraint_max": 10.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Market Manipulation",
+    "description": "Activities that distort market prices or trading volumes, such as pump-and-dump schemes or wash trading, which can create volatility and affect investor confidence.",
+    "growth_constraint_min": -10.0,
+    "growth_constraint_max": 10.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Technological Innovations",
+    "description": "Developments in blockchain technology and cryptocurrency platforms that enhance functionality, security, or scalability, potentially attracting more users and investors.",
+    "growth_constraint_min": -10.0,
+    "growth_constraint_max": 10.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Market Adoption",
+    "description": "The rate at which individuals, businesses, and institutions begin to use cryptocurrencies for transactions, store value, or invest, which directly influences market growth.",
+    "growth_constraint_min": -10.0,
+    "growth_constraint_max": 10.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Supply Chain News",
+    "description": "Information related to the supply and demand dynamics of cryptocurrencies, including mining activities, halving events, and changes in tokenomics.",
+    "growth_constraint_min": -10.0,
+    "growth_constraint_max": 10.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Corporate Actions",
+    "description": "Decisions made by companies, such as mergers, acquisitions, or partnerships within the cryptocurrency space, which can impact market dynamics and investor perceptions.",
+    "growth_constraint_min": -10.0,
+    "growth_constraint_max": 10.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Market Sentiment",
+    "description": "The overall attitude of investors towards cryptocurrencies, often influenced by social media, news coverage, and public perception, affecting buying and selling decisions.",
+    "growth_constraint_min": -10.0,
+    "growth_constraint_max": 10.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Neutral/Noise",
+    "description": "Headlines that are relevant to the cryptocurrency market but do not have a significant impact on market dynamics or growth rates, often including minor news or updates.",
+    "growth_constraint_min": 0.0,
+    "growth_constraint_max": 0.0,
+    "importance": "medium"
+  }
+]

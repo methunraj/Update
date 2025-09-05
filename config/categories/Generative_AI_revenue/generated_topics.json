@@ -1,0 +1,50 @@
+[
+  {
+    "topic": "Generative AI",
+    "active": true
+  },
+  {
+    "topic": "Artificial Intelligence",
+    "active": true
+  },
+  {
+    "topic": "AI Revenue",
+    "active": true
+  },
+  {
+    "topic": "Machine Learning",
+    "active": true
+  },
+  {
+    "topic": "OpenAI",
+    "active": false
+  },
+  {
+    "topic": "ChatGPT",
+    "active": true
+  },
+  {
+    "topic": "Investment",
+    "active": true
+  },
+  {
+    "topic": "Gemini",
+    "active": true
+  },
+  {
+    "topic": "Data Center",
+    "active": true
+  },
+  {
+    "topic": "Anthropic",
+    "active": true
+  },
+  {
+    "topic": "Meta",
+    "active": true
+  },
+  {
+    "topic": "Nvidia",
+    "active": true
+  }
+]

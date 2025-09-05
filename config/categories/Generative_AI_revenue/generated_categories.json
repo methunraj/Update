@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Geopolitical Events",
+    "description": "Major international events that can affect the Generative AI market, including conflicts, diplomatic relations, and trade agreements.",
+    "growth_constraint_min": -10.0,
+    "growth_constraint_max": 15.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Strategic Investments",
+    "description": "Investments made by companies in Generative AI technologies, startups, and research initiatives that can drive growth in the sector.",
+    "growth_constraint_min": 5.0,
+    "growth_constraint_max": 30.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Regulatory Changes",
+    "description": "New regulations or changes in existing laws that impact the Generative AI market, affecting how companies operate and innovate.",
+    "growth_constraint_min": -5.0,
+    "growth_constraint_max": 20.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Supply Chain News",
+    "description": "Updates related to the supply chain for materials and technologies essential for Generative AI development, including hardware and software components.",
+    "growth_constraint_min": -5.0,
+    "growth_constraint_max": 15.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Corporate Actions",
+    "description": "Actions taken by companies, such as mergers, acquisitions, and partnerships, that can influence market dynamics and growth opportunities.",
+    "growth_constraint_min": 0.0,
+    "growth_constraint_max": 25.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Technological Advancements",
+    "description": "Innovations and breakthroughs in Generative AI technology that can enhance capabilities and drive market growth.",
+    "growth_constraint_min": 5.0,
+    "growth_constraint_max": 30.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Market Demand Trends",
+    "description": "Shifts in consumer and enterprise demand for Generative AI products and services that can impact revenue growth.",
+    "growth_constraint_min": 0.0,
+    "growth_constraint_max": 30.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Competitive Landscape",
+    "description": "Changes in the competitive environment, including new entrants, market share shifts, and competitive strategies that affect growth.",
+    "growth_constraint_min": -5.0,
+    "growth_constraint_max": 20.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Funding Rounds",
+    "description": "Information regarding funding rounds for Generative AI startups and companies, indicating investor confidence and potential market growth.",
+    "growth_constraint_min": 0.0,
+    "growth_constraint_max": 30.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Consumer Sentiment",
+    "description": "Public perception and acceptance of Generative AI technologies, which can influence market growth and adoption rates.",
+    "growth_constraint_min": -5.0,
+    "growth_constraint_max": 20.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Partnership Developments",
+    "description": "New partnerships or collaborations between companies in the Generative AI space that can lead to shared resources and accelerated growth.",
+    "growth_constraint_min": 0.0,
+    "growth_constraint_max": 25.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Ethical Considerations",
+    "description": "Discussions and developments related to the ethical implications of Generative AI, which can impact regulation and public acceptance.",
+    "growth_constraint_min": -10.0,
+    "growth_constraint_max": 15.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Market Penetration Strategies",
+    "description": "Strategies employed by companies to penetrate new markets or segments with Generative AI offerings, influencing growth potential.",
+    "growth_constraint_min": 0.0,
+    "growth_constraint_max": 30.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Integration with Other Technologies",
+    "description": "The extent to which Generative AI integrates with other emerging technologies, such as blockchain or IoT, affecting its growth trajectory.",
+    "growth_constraint_min": 0.0,
+    "growth_constraint_max": 25.0,
+    "importance": "medium"
+  },
+  {
+    "name": "User Adoption Rates",
+    "description": "Statistics and trends regarding how quickly users are adopting Generative AI solutions, which can directly correlate with market growth.",
+    "growth_constraint_min": 0.0,
+    "growth_constraint_max": 30.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Neutral/Noise",
+    "description": "Headlines that are relevant to the Generative AI market but do not have a measurable impact on revenue growth forecasts.",
+    "growth_constraint_min": -10.0,
+    "growth_constraint_max": 10.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Research and Development Initiatives",
+    "description": "Investment in R&D for Generative AI technologies that can lead to innovative products and services, influencing long-term growth.",
+    "growth_constraint_min": 0.0,
+    "growth_constraint_max": 30.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Global Market Trends",
+    "description": "Analysis of global trends affecting the Generative AI market, including economic indicators and technological adoption rates across regions.",
+    "growth_constraint_min": -5.0,
+    "growth_constraint_max": 20.0,
+    "importance": "medium"
+  },
+  {
+    "name": "Public Policy Impact",
+    "description": "The influence of public policy on the Generative AI market, including government initiatives that support or hinder growth.",
+    "growth_constraint_min": -10.0,
+    "growth_constraint_max": 15.0,
+    "importance": "medium"
+  }
+]
